@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Riff Raff - Official Website</title>
+    
+    <style>
+        :root {
+            --primary-color: #E30B5C; /* Rock/Punk Pink */
+            --secondary-color: #333333;
+            --background-color: #121212;
+            --text-color: #f0f0f0;
+            --font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--secondary-color);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 10px 20px;
+            display: block;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        /* Music Player Styling */
+        #music-player {
+            text-align: center;
+            background-color: #222;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        #music-player h3 {
+            margin-top: 0;
+        }
+
+        /* Tour Dates Styling */
+        .tour-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .tour-list li {
+            background: #222;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 5px solid var(--primary-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tour-list button {
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* Merchandise Store Styling */
+        .merch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .merch-item {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .merch-item img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+
+        /* Gallery Styling */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 10px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .gallery-item img, .gallery-item iframe {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: var(--secondary-color);
+            border-top: 3px solid var(--primary-color);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Riff Raff</h1>
+        <nav>
+            <ul>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#tour">Tour Dates</a></li>
+                <li><a href="#store">Merch</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="music" class="container">
+        <h2>🎵 Latest Release: "Riff City Blues"</h2>
+        <div id="music-player">
+            <h3>Now Playing: "Road To Nowhere"</h3>
+            <audio controls style="width: 100%;">
+                <source src="path/to/your/song.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p>Listen to our album on Spotify, Apple Music, and more!</p>
+        </div>
+    </section>
+    
+    <hr>
+
+    <section id="tour" class="container">
+        <h2> Tour Dates</h2>
+        <ul class="tour-list">
+            <li>
+                <span>SEP 20 | **The Viper Room**, Delhi</span>
+                <button onclick="alert('Link to ticket vendor will go here!')">Tickets</button>
+            </li>
+            <li>
+                <span>OCT 05 | **Bowery Ballroom**, New York, NY</span>
+                <button onclick="alert('Link to ticket vendor will go here!')">Tickets</button>
+            </li>
+            <li>
+                <span>NOV 12 | **The Fillmore**, San Francisco, CA</span>
+                <button onclick="alert('Link to ticket vendor will go here!')">Tickets</button>
+            </li>
+        </ul>
+    </section>
+    
+    <hr>
+
+    <section id="store" class="container">
+        <h2>🛍️ Merchandise Store</h2>
+        <div class="merch-grid">
+            <div class="merch-item">
+                <img src="https://usstore.muse.mu/cdn/shop/products/absolution_album_t-shirt_bg_1500x.png?v=1648140990" alt="Band T-Shirt">
+                <p>Album Art T-Shirt</p>
+                <p style="color: var(--primary-color);">₹625.00</p>
+                <button onclick="addToCart('T-Shirt')" style="background-color: var(--primary-color);">Add to Cart</button>
+            </div>
+            <div class="merch-item">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.ICgw7BhpWmX3AT0ron_AhAHaFv?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Vinyl Record">
+                <p>Riff City Blues Vinyl</p>
+                <p style="color: var(--primary-color);">₹535.00</p>
+                <button onclick="addToCart('Vinyl')" style="background-color: var(--primary-color);">Add to Cart</button>
+            </div>
+            <div class="merch-item">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.3s-8Xn1TDi5dBrXFuX3yHAHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Band Hoodie">
+                <p>Official Band Hoodie</p>
+                <p style="color: var(--primary-color);">₹1045.00</p>
+                <button onclick="addToCart('Hoodie')" style="background-color: var(--primary-color);">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    
+    <hr>
+
+    <section id="gallery" class="container">
+        <h2>📸 Gallery & Videos</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://tse3.mm.bing.net/th/id/OIP.zCr1U7IkBPx6klYSJW6tDwHaEK?cb=ucfimg2&ucfimg=1&w=1920&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Band Live Shot 1"></div>
+            <div class="gallery-item"><img src="https://www.iwmbuzz.com/wp-content/uploads/2019/09/indian-bands-that-you-should-definitely-listen-to-right-now.jpg" alt="Band Portrait"></div>
+            
+            <div class="gallery-item">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/YOUR_VIDEO_ID" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            
+            <div class="gallery-item"><img src="https://tse3.mm.bing.net/th/id/OIP.vyMQo3TFImQH6OAUJOmaWAHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Band Backstage"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p> 2025 The Riff Raff. All Rights Reserved.</p>
+        <p>Follow us on <a href="#" style="color: var(--primary-color);">Social Media</a></p>
+    </footer>
+
+    <script>
+        // Simple function to simulate adding an item to a cart
+        function addToCart(item) {
+            console.log(item + ' added to cart.');
+            alert(item + ' has been added to your cart!');
+        }
+        
+        // Example for future music player controls (not fully implemented here)
+        const audioPlayer = document.querySelector('audio');
+        
+        audioPlayer.onplay = () => {
+            console.log('Music started playing.');
+            // You could update the "Now Playing" text here
+        };
+
+        // You would add more sophisticated JavaScript here for:
+        // 1. A dynamic merchandise store (e.g., fetching product data).
+        // 2. An image gallery lightbox/modal viewer.
+        // 3. Advanced music player controls (next/previous track).
+    </script>
+</body>
+</html>
